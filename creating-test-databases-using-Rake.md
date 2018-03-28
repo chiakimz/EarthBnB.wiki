@@ -25,3 +25,4 @@ task :create_user_table do
 end
 ```
   
+Rake commands are run from the command line, in the root folder of the project. You run them by entering *rake name_of_task*, e.g. to run the above, enter *rake create_user_table*.
