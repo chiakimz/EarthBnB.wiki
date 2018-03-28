@@ -1,6 +1,6 @@
 # **Enabling static files with express.js**
 
-To enable CSS and Image files to be available from a folder within the home directory we need to enable express.js to serve static files. **NOTE: No Important files such as ENV, Passwords Etc should be put in this file as it will be accessible by the public.**
+To enable CSS and Image files to be available from a folder within the home directory we need to enable express.js to serve static files. **NOTE: No Important files such as ENV variables, Passwords etc. should be put in this folder as it will be accessible by the public.**
 
 You need to have a folder inside of the home directory called public. Then in your express.js index file you need to add the following code:
 
