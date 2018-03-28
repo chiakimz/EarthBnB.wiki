@@ -1,3 +1,11 @@
+# The fix:
+`connectionString: process.env.DATABASE_URL || 'postgres://localhost:5432/bnb_test',`
+The last addition after the or statement fixed our issue with heroku knowing which database to use. `process.env.DATABASE_URL` is a node env variable and heroku somehow sets it to its own config var `heroku config`. In our own computer this is not set. So by adding the or statement now `postgress node` now know which database to connect to!
+
+
+***
+# The issue:
+
 The problem: when a new pool of PG database clients is created, it needs to know what database to connect to. This is done in our code with the connection string in this statement, which contains a connection path to a database as the node environmental variable *process.env.DATABASE_URL*:
 
 ```
