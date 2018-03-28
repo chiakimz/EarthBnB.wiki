@@ -4,4 +4,4 @@ At the moment, we have no web interface for adding or removing data from the dat
 heroku pg:psql
 ```
 
- This will let you run psql commands on the database attached to our app. See here (http://www.cheat-sheets.org/sites/sql.su/) for a list of SQL commands, for instance type in `\dt' to see all the tables in our database.
+ This will let you run psql commands on the database attached to our app. See here (http://www.cheat-sheets.org/sites/sql.su/) for a list of SQL commands, for instance type in `\dt` to see all the tables in our database.
