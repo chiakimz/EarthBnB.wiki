@@ -1,4 +1,4 @@
-#The problem#
+**The problem**
 
 Post requests have their parameters hidden within the body of the request. The body is a really, really large list of key-value pairs, weird data objects, probably incredibly important stuff, but also pretty hard to understand. To get our parameters out, we need to add a `body parser` - a package that can read the body of a post request and  return the parameters we are interested in. To install the body parser we need to run this command in a console in the root folder of the app: 
 
