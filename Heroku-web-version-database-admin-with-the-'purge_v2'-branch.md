@@ -20,3 +20,8 @@ This will overwrite the current web app with the data admin version. when you go
 
 These actions need to be done in order - if you want to rebuild the tables, you have to destroy them first! These buttons simply execute the SQL queries that are in the index.js file. To change their actions (e.g. if you want to add columns to a database), go into the index.js file and alter the query strings accordingly.
 
+When you have finished adjusting the database, run this to return the app to normal state:
+
+```
+git push heroku -f master
+```
