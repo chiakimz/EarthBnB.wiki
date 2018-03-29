@@ -66,3 +66,5 @@ app.post('/session/signin_user', function(request, response) {
   });
 });
 ```
+
+TL:DR - ALL PROCESSING involving the results of a database query have to be done WITHIN THE CALLBACK FUNCTION!!
