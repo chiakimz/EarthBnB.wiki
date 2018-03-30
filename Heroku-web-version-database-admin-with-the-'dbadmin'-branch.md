@@ -4,11 +4,11 @@ We can use Rake to automate database admin tasks (creating/destroying tables, ad
 
 **The Solution**
 
-We have made a branch of our project (*purge_v2*) that replaces the proper site with a single page with buttons to perform various database tasks. To use this, run the following commands from a console in the root folder of the app:
+We have made a branch of our project (*dbadmin*) that replaces the proper site with a single page with buttons to perform various database tasks. To use this, run the following commands from a console in the root folder of the app:
 
 ```
-git checkout purge_v2
-git push heroku -f purge_v2:master
+git checkout dbadmin
+git push heroku -f dbadmin:master
 ``` 
 
 This will overwrite the current web app with the data admin version. when you go to https://earthbnb.herokuapp.com you should see a page with buttons for:  
