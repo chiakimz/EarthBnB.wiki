@@ -2,7 +2,7 @@ Over the last few projects I have used a CSS framework to rapidly prototype my p
 
 There are a number of different css frameworks in the wild, such as: bootstrap, purecss and spectre which I will document about in this article.
 
-I find that bootstrap it quite heavy (Too many extensions and features for what I want & the file size becomes too large) hence why I chose Spectre [https://picturepan2.github.io/spectre/index.html](https://picturepan2.github.io/spectre/index.html).
+I find that bootstrap is quite heavy (Too many extensions and features for what I want, therefore the file size is too large) hence why I chose Spectre [https://picturepan2.github.io/spectre/index.html](https://picturepan2.github.io/spectre/index.html).
 
 The first important part is installation, you will need the public folder to serve static files (Please check out my other entry about serving static files with express). You will need to link this file inside of your html file(s) ie. `<link rel="stylesheet" href="spectre.min.css">` 
 
